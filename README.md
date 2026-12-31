@@ -26,3 +26,6 @@ lapangan yang lengkap dan siap pakai.
 4. Modifikasi via set-ulang, bukan remove-readd.
 5. Log prefix "smi-" tiga level: info/error/kritikal.
 
+---
+
+Dibuat oleh [SettingMikrotikIndonesia](https://settingmikrotikindonesia.com) — [jasa setting MikroTik remote](https://settingmikrotikindonesia.com/pages/layanan.html) untuk ISP, RT/RW Net, hotspot, dan kantor di seluruh Indonesia. Paket jasa tersedia di [toko resmi SMI](https://ecommerce.settingmikrotikindonesia.com/products/paket-setting-mikrotik-dasar).
